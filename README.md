@@ -4,11 +4,7 @@ Proyek akhir kelas **Belajar Fundamental Analisis Data** dalam program **Coding 
 
 Proyek ini menganalisis data penyewaan sepeda di Washington D.C. (2011–2012) untuk menjawab: *kapan, di musim apa, dan dalam kondisi cuaca seperti apa sepeda paling banyak disewa?* Hasilnya disajikan dalam notebook analisis dan dashboard interaktif.
 
-🔗 **Dashboard (live):** ...
-
-<!-- Setelah mengunggah ke GitHub, ganti USERNAME dan REPO lalu aktifkan badge Colab di bawah:
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/USERNAME/REPO/blob/main/Proyek_Analisis_Data.ipynb) -->
-
+🔗 **Dashboard:** https://chrisimana-bike-sharing-analysis.streamlit.app/
 
 ---
 
@@ -67,7 +63,7 @@ Proyek ini menganalisis data penyewaan sepeda di Washington D.C. (2011–2012) u
 
 ```bash
 # 1. Clone repositori
-git clone https://github.com/USERNAME/REPO.git
+git clone https://github.com/Chrisimana/bike-sharing-analysis
 cd REPO
 
 # 2. (Opsional) buat virtual environment
