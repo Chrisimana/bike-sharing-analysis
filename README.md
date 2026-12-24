@@ -90,4 +90,4 @@ Fanaee-T, H., & Gama, J. (2013). *Event labeling combining ensemble detectors an
 
 ## Lisensi
 
-Kode pada repositori ini berlisensi [MIT](LICENSE). Data, serta model yang dilatih dari data tersebut, mengikuti ketentuan sumber datanya masing-masing.
+Kode pada repositori ini berlisensi [MIT](LICENSE.md). Data, serta model yang dilatih dari data tersebut, mengikuti ketentuan sumber datanya masing-masing.
