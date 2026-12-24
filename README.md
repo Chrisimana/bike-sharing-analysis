@@ -87,3 +87,7 @@ Fanaee-T, H., & Gama, J. (2013). *Event labeling combining ensemble detectors an
 ## 👤 Penulis
 
 **Christian Imanuel Admojo** · ID Dicoding: `chrisimana`
+
+## Lisensi
+
+Kode pada repositori ini berlisensi [MIT](LICENSE). Data, serta model yang dilatih dari data tersebut, mengikuti ketentuan sumber datanya masing-masing.
