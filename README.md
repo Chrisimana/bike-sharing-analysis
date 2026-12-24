@@ -1,14 +1,14 @@
-# 🚲 Bike Sharing Analytics: Analisis Data & Dashboard Interaktif
+# Bike Sharing Analytics: Analisis Data & Dashboard Interaktif
 
 Proyek akhir kelas **Belajar Fundamental Analisis Data** dalam program **Coding Camp powered by DBS Foundation x Dicoding**.
 
 Proyek ini menganalisis data penyewaan sepeda di Washington D.C. (2011–2012) untuk menjawab: *kapan, di musim apa, dan dalam kondisi cuaca seperti apa sepeda paling banyak disewa?* Hasilnya disajikan dalam notebook analisis dan dashboard interaktif.
 
-🔗 **Dashboard:** https://chrisimana-bike-sharing-analysis.streamlit.app/
+**Dashboard:** https://chrisimana-bike-sharing-analysis.streamlit.app/
 
 ---
 
-## 📌 Ringkasan Temuan
+## Ringkasan Temuan
 
 | # | Pertanyaan bisnis | Temuan utama |
 |---|---|---|
@@ -23,11 +23,11 @@ Proyek ini menganalisis data penyewaan sepeda di Washington D.C. (2011–2012) u
   <img src="assets/02_pola_jam.png" width="49%" alt="Pola jam sibuk">
 </p>
 
-> ⚠️ **Catatan kualitas data:** dokumentasi dataset melabeli kode musim `1 = Spring`, namun tanggalnya menunjukkan kode 1 = Januari–Maret (musim dingin). Proyek ini mengoreksi label sesuai kalender sebenarnya (dibuktikan di bagian *Assessing Data* pada notebook).
+> **Catatan kualitas data:** dokumentasi dataset melabeli kode musim `1 = Spring`, namun tanggalnya menunjukkan kode 1 = Januari–Maret (musim dingin). Proyek ini mengoreksi label sesuai kalender sebenarnya (dibuktikan di bagian *Assessing Data* pada notebook).
 
 ---
 
-## 🧰 Alur & Teknologi
+## Alur & Teknologi
 
 - **Data wrangling:** gathering, assessing (missing value, duplikat, konsistensi `day` vs `hour`, outlier IQR, validasi label musim), cleaning (tipe data, label, denormalisasi suhu/kelembapan/angin)
 - **EDA:** agregasi per musim, tahun, jam, cuaca; korelasi; *manual grouping* (Low/Medium/High Demand)
@@ -35,7 +35,7 @@ Proyek ini menganalisis data penyewaan sepeda di Washington D.C. (2011–2012) u
 - **Dashboard:** Streamlit dengan filter rentang tanggal dan musim, insight yang ikut berubah mengikuti filter
 - **Bahasa & library:** Python, pandas, NumPy, Matplotlib, Seaborn, Plotly, Streamlit
 
-## 📊 Fitur Dashboard
+## Fitur Dashboard
 
 - Ringkasan KPI: total penyewaan, rata-rata harian, puncak harian, dan pertumbuhan 2012 vs 2011
 - Tren per musim (rata-rata, 2011 vs 2012, *casual* vs *registered*)
@@ -44,7 +44,7 @@ Proyek ini menganalisis data penyewaan sepeda di Washington D.C. (2011–2012) u
 - Segmentasi hari berdasarkan tingkat permintaan
 - Kesimpulan dan rekomendasi bisnis
 
-## 🗂️ Struktur Repositori
+## Struktur Repositori
 
 ```
 ├── dashboard.py                  # Aplikasi Streamlit
@@ -59,7 +59,7 @@ Proyek ini menganalisis data penyewaan sepeda di Washington D.C. (2011–2012) u
 └── README.md
 ```
 
-## ▶️ Menjalankan Secara Lokal
+## Menjalankan Secara Lokal
 
 ```bash
 # 1. Clone repositori
@@ -79,12 +79,12 @@ streamlit run dashboard.py
 
 Untuk membuka notebook: `jupyter notebook Proyek_Analisis_Data.ipynb` atau unggah ke Google Colab (jika file data belum ada, notebook akan meminta Anda mengunggah `day.csv` dan `hour.csv` dari folder `data/`).
 
-## 📚 Sumber Data
+## Sumber Data
 
 Bike Sharing Dataset (Capital Bikeshare, Washington D.C., 2011–2012), UCI Machine Learning Repository.
 Fanaee-T, H., & Gama, J. (2013). *Event labeling combining ensemble detectors and background knowledge.* Progress in Artificial Intelligence.
 
-## 👤 Penulis
+## Penulis
 
 **Christian Imanuel Admojo** · ID Dicoding: `chrisimana`
 
